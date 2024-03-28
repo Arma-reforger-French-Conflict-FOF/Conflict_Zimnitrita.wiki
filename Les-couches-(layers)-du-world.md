@@ -21,6 +21,9 @@ Cela signifie qu'il est nécessaire de changer leur position sur la carte pour a
 - ## `Mines.layer`
 
 - ## `Posters.layer`
+Cette couches fait spawner different affiche sur la carte
+- affiche sur les mur 
+- prospectus au sol 
 
 - ## `StartingPoints.layer`
 
