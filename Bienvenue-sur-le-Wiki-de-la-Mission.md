@@ -44,6 +44,8 @@ Cela signifie qu'il est nécessaire de changer leur position sur la carte pour a
 
 - ## `BarricadesAndSandbags.layer`
 
+- ## `Bases.layer`
+
 - ## `Bunkers.layer`
 
 - ## `Checkpoints.layer`
