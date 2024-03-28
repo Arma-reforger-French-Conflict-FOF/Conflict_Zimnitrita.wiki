@@ -1,5 +1,3 @@
-# Bienvenue sur le Wiki de la Mission
-
 ## Objectif
 
 Ce wiki a été **conçu dans le but d'expliquer les changements et les options disponibles** au sein de notre projet, afin de permettre à l'ensemble de l'équipe de progresser de manière efficace et coordonnée.
