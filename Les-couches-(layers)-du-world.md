@@ -17,6 +17,7 @@ Cela signifie qu'il est nécessaire de changer leur position sur la carte pour a
 - ## `Checkpoints.layer`
 
 - ## `MGNests.layer`
+Fait spawner des composition de sac de sable avec des armes statiques que l'ia est censé utiliser
 
 - ## `Mines.layer`
 
